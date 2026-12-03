@@ -1,0 +1,184 @@
+body {
+  margin: 0;
+  font-family: "Sniglet", system-ui;
+  line-height: 1.7em;
+}
+p {
+  font-family: "Google Sans", sans-serif;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(240, 217, 240);
+  padding-right: 2%;
+}
+
+#logo {
+  width: 350px;
+  height: 350px;
+}
+
+#navmain {
+  width: 40%;
+  background-color: rgb(75, 45, 75);
+  border-radius: 10px;
+}
+#navmain ul {
+  display: flex;
+  list-style-type: none;
+  justify-content: space-around;
+  padding-left: 0;
+  padding: 1%;
+}
+#navmain a {
+  text-decoration: none;
+  color: white;
+}
+#navmain a:hover {
+  text-decoration: underline;
+}
+a {
+  color: black;
+}
+#logoandtitle {
+  display: flex;
+  align-items: center;
+}
+footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 3%;
+  background-color: rgb(207, 164, 189);
+}
+footer a {
+  font-family: "Google Sans", sans-serif;
+}
+main {
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+#news article {
+  border: 2px solid rgb(187, 187, 187);
+  margin-bottom: 70px;
+  padding: 1%;
+  border-radius: 5px;
+  background-color: rgba(128, 128, 128, 0.63);
+}
+#news article p {
+  padding: 1%;
+}
+.picturecontainer {
+  display: flex;
+  justify-content: center;
+  padding: 1%;
+}
+.picturecontainer img {
+  border-radius: 5px;
+  max-width: 600px;
+  width: 100%;
+}
+h3 {
+  text-align: center;
+}
+h2 {
+  text-align: center;
+}
+#background {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("/media/lilac.png");
+  background-image: url("/media/lilac.avif");
+  top: 0px;
+  left: 0px;
+  z-index: -5;
+}
+.show {
+  right: 0 !important;
+}
+.hamburger {
+  display: none;
+}
+#menuopen {
+  display: none;
+  border: none;
+  background: none;
+}
+#menuopen img {
+  width: 80px;
+  height: 80px;
+}
+#menuclose {
+  border: none;
+  background: none;
+}
+#menuclose img {
+  width: 80px;
+  height: 80px;
+}
+#mobiletitle {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.664);
+  padding: 2%;
+  border-radius: 5px;
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  #logo {
+    width: 200px;
+    height: 200px;
+  }
+  #navmain {
+    position: fixed;
+    top: 0;
+    right: -110%;
+    transition: right 300ms ease-out;
+    width: 100%;
+    border-radius: 0;
+  }
+  #navmain ul {
+    height: 100vh;
+    width: 100vw;
+    flex-direction: column;
+    align-items: flex-end;
+    margin: 0;
+    padding: 0;
+  }
+  #navmain ul a {
+    margin-right: 3rem;
+    font-size: 2rem;
+  }
+  .hamburger {
+    display: block;
+    margin-right: 1rem;
+  }
+  #menuopen {
+    display: block;
+  }
+  main {
+    width: 80%;
+  }
+}
+
+@media (max-width: 600px) {
+  main {
+    width: 95%;
+  }
+  #mobiletitle {
+    display: block;
+  }
+  #bigscreentitle {
+    display: none;
+  }
+  footer {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 6%;
+  }
+  footer a {
+    margin-bottom: 40px;
+  }
+}

@@ -7,24 +7,89 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Sniglet:wght@400;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/css/styles.css" />
     <title>Josefine's städ AB | Hem</title>
   </head>
   <body>
     <header>
-      <img src="/media/New Project.svg" id="logo" />
+      <div id="logoandtitle">
+        <img src="/media/New Project.svg" id="logo" alt="" />
+        <h1 id="bigscreentitle">Josefine's Städ AB</h1>
+      </div>
+      <button
+        id="menuopen"
+        aria-label="Öppna meny"
+        aria-expanded="false"
+        aria-controls="navmain"
+      >
+        <img src="/media/open.svg" />
+      </button>
       <nav id="navmain">
         <ul>
+          <li class="hamburger">
+            <button id="menuclose" aria-label="Stäng meny">
+              <img src="/media/close.svg" alt="" />
+            </button>
+          </li>
           <li><a href="index.html">Hem</a></li>
           <li><a href="service.html">Tjänster</a></li>
           <li><a href="about.html">Om oss</a></li>
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <h1 id="mobiletitle">Josefine's Städ AB</h1>
+      <section id="news">
+        <h2>Nyheter</h2>
+        <article>
+          <div class="picturecontainer">
+            <picture>
+              <source srcset="/media/cleaner.avif" type="image/avif" />
+              <img
+                src="/media/cleaner.jpg"
+                alt="Städare med dammvippa framför en spegel."
+              />
+            </picture>
+          </div>
+          <h3>Nu finns det nya städtillfällen för hemstäd!</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam
+            debitis id excepturi corrupti natus in ipsam officiis ullam pariatur
+            quod eaque et nulla cum, vero earum! Corporis recusandae ipsa
+            ratione.
+          </p>
+        </article>
+        <article>
+          <div class="picturecontainer">
+            <picture>
+              <source srcset="/media/cleaners.avif" type="image/avif" />
+              <img
+                src="/media/cleaners.jpg"
+                alt="Tre lokalvårdare som städar ett kök."
+              />
+            </picture>
+          </div>
+          <h3>Vi uttökar personalstyrkan!</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus
+            quia commodi illo dignissimos, molestiae similique veritatis tempora
+            ratione et veniam accusamus doloremque cumque dolor quo qui quis
+            fuga corrupti provident.
+          </p>
+        </article>
+      </section>
+    </main>
     <footer>
-      <p>Integritetspolicy</p>
-      <p>Cookie- och Privatpolicy</p>
+      <a href="#">Integritetspolicy</a>
+      <a href="#">Cookie- och Privatpolicy</a>
     </footer>
+    <script src="/js/main.js"></script>
+    <div id="background"></div>
   </body>
 </html>
