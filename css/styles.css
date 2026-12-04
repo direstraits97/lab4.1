@@ -54,14 +54,13 @@ footer {
 footer a {
   font-family: "Google Sans", sans-serif;
 }
-main {
+#index {
   width: 60%;
   margin-left: auto;
   margin-right: auto;
 }
-#news article {
+article {
   border: 2px solid rgb(187, 187, 187);
-  margin-bottom: 70px;
   padding: 1%;
   border-radius: 5px;
   background-color: rgba(128, 128, 128, 0.63);
@@ -77,6 +76,16 @@ main {
 .picturecontainer img {
   border-radius: 5px;
   max-width: 600px;
+  width: 100%;
+}
+.picturecontainerm {
+  display: flex;
+  justify-content: center;
+  padding: 1%;
+}
+.picturecontainerm img {
+  border-radius: 10px;
+  max-width: 400px;
   width: 100%;
 }
 h3 {
@@ -125,6 +134,45 @@ h2 {
   border-radius: 5px;
   display: none;
 }
+#picturetextflex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+#aboutservice article {
+  padding: 2%;
+  width: 30%;
+}
+#service {
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+#index article {
+  margin-bottom: 70px;
+}
+#offeredservices article {
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+#offeredservices {
+  border: 2px solid rgb(187, 187, 187);
+  padding: 2%;
+  border-radius: 5px;
+  background-color: rgba(128, 128, 128, 0.63);
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 70px;
+}
+#offeredservices h3 {
+  text-align: left;
+}
 
 @media (max-width: 1024px) {
   #logo {
@@ -158,14 +206,23 @@ h2 {
   #menuopen {
     display: block;
   }
-  main {
+  #index {
     width: 80%;
+  }
+  #picturetextflex {
+    flex-direction: column;
+  }
+  #aboutservice article {
+    width: 70%;
+  }
+  #offeredservices {
+    width: 70%;
   }
 }
 
 @media (max-width: 600px) {
-  main {
-    width: 95%;
+  #index {
+    width: 90%;
   }
   #mobiletitle {
     display: block;
@@ -180,5 +237,18 @@ h2 {
   }
   footer a {
     margin-bottom: 40px;
+  }
+  #offeredservices {
+    width: 100%;
+    padding: 0;
+  }
+  #offeredservices article {
+    padding: 0;
+  }
+  #aboutservice article {
+    width: 100%;
+  }
+  #aboutservice article p {
+    padding: 2%;
   }
 }
