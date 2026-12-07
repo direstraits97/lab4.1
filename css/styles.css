@@ -54,8 +54,8 @@ footer {
 footer a {
   font-family: "Google Sans", sans-serif;
 }
-#index {
-  width: 60%;
+main {
+  width: 70%;
   margin-left: auto;
   margin-right: auto;
 }
@@ -65,8 +65,14 @@ article {
   border-radius: 5px;
   background-color: rgba(128, 128, 128, 0.63);
 }
+#news article {
+  margin-bottom: 70px;
+}
 #news article p {
   padding: 1%;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
 }
 .picturecontainer {
   display: flex;
@@ -139,18 +145,14 @@ h2 {
   align-items: center;
   justify-content: center;
   margin-bottom: 50px;
+  border: 2px solid gray;
+  background-color: rgba(61, 61, 61, 0.452);
+  padding: 2%;
+  border-radius: 10px;
 }
 #aboutservice article {
   padding: 2%;
-  width: 30%;
-}
-#service {
-  width: 80%;
-  margin-left: auto;
-  margin-right: auto;
-}
-#index article {
-  margin-bottom: 70px;
+  width: 50%;
 }
 #offeredservices article {
   border: none;
@@ -165,13 +167,75 @@ h2 {
   padding: 2%;
   border-radius: 5px;
   background-color: rgba(128, 128, 128, 0.63);
-  width: 60%;
   margin-left: auto;
   margin-right: auto;
   margin-bottom: 70px;
 }
 #offeredservices h3 {
   text-align: left;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  padding: 2%;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+#form {
+  border: 2px solid rgb(187, 187, 187);
+  border-radius: 5px;
+  background-color: rgba(128, 128, 128, 0.63);
+  margin-bottom: 70px;
+}
+textarea {
+  height: 60px;
+  font-family: "Google Sans", sans-serif;
+}
+input {
+  height: 25px;
+  font-family: "Google Sans", sans-serif;
+}
+select {
+  height: 30px;
+  font-family: "Google Sans", sans-serif;
+}
+.about article {
+  margin-bottom: 50px;
+  padding: 1%;
+}
+.about article p {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.about article ul {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.primarybutton {
+  height: 40px;
+  width: 30%;
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1.1rem;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  min-width: 175px;
+}
+.primarybutton:hover {
+  cursor: pointer;
+}
+.aboutheadingandp {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.aboutheadingandp p {
+  width: 100% !important;
 }
 
 @media (max-width: 1024px) {
@@ -206,23 +270,32 @@ h2 {
   #menuopen {
     display: block;
   }
-  #index {
+  main {
     width: 80%;
   }
   #picturetextflex {
     flex-direction: column;
   }
   #aboutservice article {
-    width: 70%;
+    width: 80%;
   }
-  #offeredservices {
-    width: 70%;
+  #news article p {
+    width: 80%;
+  }
+  .about article p {
+    width: 80%;
+  }
+  .about article ul {
+    width: 80%;
+  }
+  .aboutheadingandp {
+    width: 80%;
   }
 }
 
 @media (max-width: 600px) {
-  #index {
-    width: 90%;
+  main {
+    width: 95%;
   }
   #mobiletitle {
     display: block;
@@ -247,8 +320,33 @@ h2 {
   }
   #aboutservice article {
     width: 100%;
+    border: none;
+    background-color: transparent;
   }
   #aboutservice article p {
     padding: 2%;
+  }
+  #picturetextflex {
+    background-color: rgba(128, 128, 128, 0.63);
+    border: 2px solid rgb(187, 187, 187);
+  }
+  #news article p {
+    width: 90%;
+  }
+  #logo {
+    width: 140px;
+    height: 140px;
+  }
+  .about article p {
+    width: 90%;
+  }
+  textarea {
+    height: 100px;
+  }
+  .about article ul {
+    width: 90%;
+  }
+  .aboutheadingandp {
+    width: 90%;
   }
 }
