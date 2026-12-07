@@ -3,7 +3,138 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Sniglet:wght@400;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
     <title>Josefine's Städ AB | Tjänster</title>
   </head>
-  <body></body>
+  <body>
+    <header>
+      <div id="logoandtitle">
+        <img src="/media/New Project.svg" id="logo" alt="" />
+        <h1 id="bigscreentitle">Josefine's Städ AB</h1>
+      </div>
+      <button
+        id="menuopen"
+        aria-label="Öppna meny"
+        aria-expanded="false"
+        aria-controls="navmain"
+      >
+        <img src="/media/open.svg" />
+      </button>
+      <nav id="navmain">
+        <ul>
+          <li class="hamburger">
+            <button id="menuclose" aria-label="Stäng meny">
+              <img src="/media/close.svg" alt="" />
+            </button>
+          </li>
+          <li><a href="index.html">Hem</a></li>
+          <li><a href="service.html">Tjänster</a></li>
+          <li><a href="about.html">Om oss</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1 id="mobiletitle">Josefine's Städ AB</h1>
+      <section id="aboutservice">
+        <h2>Våra tjänster</h2>
+        <div id="picturetextflex">
+          <div class="picturecontainerm">
+            <picture>
+              <source srcset="/media/cleaningmirror.avif" type="image/avif" />
+              <img src="/media/cleaningmirror.jpg" alt="Kvinna putsar spegel" />
+            </picture>
+          </div>
+          <article>
+            <h3>Vi gör din vardag lite renare</h3>
+            <p>
+              Ett rent och välstädat hem skapar både trivsel och lugn. Oavsett
+              om du behöver regelbunden hjälp med städningen, en ordentlig
+              storstädning eller en skinande ren bostad inför flytten finns vi
+              här för att hjälpa dig.
+            </p>
+            <p>
+              Vi erbjuder flexibla städtjänster som anpassas efter dina behov
+              och önskemål. Med noggrannhet, omtanke och känsla för detaljer ser
+              vi till att du kan lägga tiden på det som är viktigast för dig.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="offeredservices">
+        <h2>Våra städtjänster</h2>
+        <article>
+          <h3>Hemstäd</h3>
+          <p>
+            Med vår hemstädning får du ett rent och trivsamt hem utan att behöva
+            lägga din egen tid på städningen. Vi tar hand om allt från
+            dammsugning och golvtorkning till avtorkning av köksytor och
+            rengöring av badrum. Vi erbjuder både regelbunden städning och
+            städning vid enstaka tillfällen.
+          </p>
+        </article>
+        <article>
+          <h3>Storstäd</h3>
+          <p>
+            Ibland behövs mer än den vanliga veckostädningen. Med vår
+            storstädning går vi grundligt igenom ditt hem och fokuserar på de
+            områden som lätt glöms bort i vardagen. Vi rengör bland annat
+            lister, dörrar, köksytor, badrum och andra ytor där damm och smuts
+            gärna samlas. Resultatet blir ett riktigt fräscht hem från golv till
+            tak.
+          </p>
+        </article>
+        <article>
+          <h3>Flyttstäd</h3>
+          <p>
+            En flytt innebär ofta mycket att tänka på. Låt oss ta hand om
+            städningen så att du kan fokusera på ditt nya hem. Vi utför en
+            noggrann flyttstädning där vi rengör bostadens alla utrymmen,
+            inklusive kök, badrum, garderober, golv och fönster. Vi arbetar
+            efter en tydlig checklista för att säkerställa att bostaden lämnas i
+            ett välstädat skick.
+          </p>
+        </article>
+        <article>
+          <h3>Fönsterputs</h3>
+          <p>
+            Rena fönster gör stor skillnad för känslan i ett hem. Under vår- och
+            sommarsäsongen erbjuder vi professionell fönsterputsning som ger
+            dina fönster en skinande ren finish. Vi putsar fönstren noggrant och
+            tar bort smuts, damm och fläckar så att du får ett klarare
+            ljusinsläpp och en fräschare känsla i bostaden.
+          </p>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <h2>Viktig information om webbplatsen</h2>
+        <p><a href="integrity.html">Integritetspolicy</a></p>
+        <p><a href="ai.html">AI som hjälpmedel</a></p>
+      </div>
+      <div>
+        <h2>Kontakta oss:</h2>
+        <p>
+          Tel:
+          <a href="tel:#">073-123 45 67</a>
+        </p>
+        <p>
+          Epost:
+          <a href="mailto:#">josefinesstad@gmail.com</a>
+        </p>
+      </div>
+    </footer>
+    <script src="/js/main.js"></script>
+    <div id="background"></div>
+  </body>
 </html>
