@@ -19,21 +19,65 @@
   <body>
     <header>
       <div id="logoandtitle">
-        <img src="/media/New Project.svg" id="logo" />
-        <h1>Josefine's Städ AB</h1>
+        <img src="/media/New Project.svg" id="logo" alt="" />
+        <h1 id="bigscreentitle">Josefine's Städ AB</h1>
       </div>
+      <button
+        id="menuopen"
+        aria-label="Öppna meny"
+        aria-expanded="false"
+        aria-controls="navmain"
+      >
+        <img src="/media/open.svg" />
+      </button>
       <nav id="navmain">
         <ul>
+          <li class="hamburger">
+            <button id="menuclose" aria-label="Stäng meny">
+              <img src="/media/close.svg" alt="" />
+            </button>
+          </li>
           <li><a href="index.html">Hem</a></li>
           <li><a href="service.html">Tjänster</a></li>
           <li><a href="about.html">Om oss</a></li>
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <h1 id="mobiletitle">Josefine's Städ AB</h1>
+      <section id="ai">
+        <h2>Hur har AI använts för att skapa denna webbplats?</h2>
+        <article>
+          <h3>AI som hjälpmedel på Josefine's Städ AB</h3>
+          <p>
+            För att kunna fylla denna webbplats med innehåll, så har vissa av
+            bilderna och texterna AI-genererats med hjälp av ChatGPT. Allt
+            innehåll i integritetspolicyn och information om företaget och dess
+            tjänster har AI skapat, samt bilder på anställda och beskrivningar
+            av dessa anställda.
+          </p>
+        </article>
+      </section>
+    </main>
     <footer>
-      <a href="#">Integritetspolicy</a>
-      <a href="#">Cookie- och Privatpolicy</a>
+      <div>
+        <h2>Viktig information om webbplatsen</h2>
+        <p><a href="integrity.html">Integritetspolicy</a></p>
+        <p><a href="ai.html">AI som hjälpmedel</a></p>
+      </div>
+      <div>
+        <h2>Kontakta oss:</h2>
+        <p>
+          Tel:
+          <a href="tel:#">073-123 45 67</a>
+        </p>
+        <p>
+          Epost:
+          <a href="mailto:#">josefinesstad@gmail.com</a>
+        </p>
+      </div>
     </footer>
+    <script src="/js/main.js"></script>
+    <div id="background"></div>
   </body>
 </html>
