@@ -237,6 +237,22 @@ select {
 .aboutheadingandp p {
   width: 100% !important;
 }
+footer p {
+  text-align: center;
+}
+#integrity article {
+  margin-bottom: 50px;
+}
+#integrity article p {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+#integrity article ul {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
 
 @media (max-width: 1024px) {
   #logo {
@@ -291,6 +307,21 @@ select {
   .aboutheadingandp {
     width: 80%;
   }
+  form {
+    width: 80%;
+  }
+  #offeredservices article {
+    width: 80%;
+  }
+  footer {
+    flex-direction: column;
+  }
+  #integrity article p {
+    width: 80%;
+  }
+  #integrity article ul {
+    width: 80%;
+  }
 }
 
 @media (max-width: 600px) {
@@ -306,7 +337,8 @@ select {
   footer {
     flex-direction: column;
     text-align: center;
-    padding-top: 6%;
+    padding-top: 10%;
+    padding-bottom: 5%;
   }
   footer a {
     margin-bottom: 40px;
@@ -317,6 +349,7 @@ select {
   }
   #offeredservices article {
     padding: 0;
+    width: 90%;
   }
   #aboutservice article {
     width: 100%;
@@ -345,8 +378,19 @@ select {
   }
   .about article ul {
     width: 90%;
+    padding-left: 20px;
   }
   .aboutheadingandp {
     width: 90%;
+  }
+  form {
+    width: 90%;
+  }
+  #integrity article p {
+    width: 90%;
+  }
+  #integrity article ul {
+    width: 90%;
+    padding-left: 20px;
   }
 }
